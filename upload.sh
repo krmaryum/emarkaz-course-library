@@ -12,7 +12,7 @@
 
 set -e
 
-REPO_DIR="/c/Linux/emarkaz-course-library"
+REPO_DIR="/d/Linux/emarkaz-course-library"
 DEFAULT_COMMIT_MESSAGE="Add books and update library pages"
 
 echo "=========================================="
